@@ -2,6 +2,7 @@ Project Diablo 2 Wiki
 
 * [Home](https://github.com/ProjectDiablo2/PD2/wiki/)
 * [Classes](https://github.com/ProjectDiablo2/PD2/wiki/Classes)
+* [Skills](https://github.com/ProjectDiablo2/PD2/wiki/Skills)
   * [Amazon](https://github.com/ProjectDiablo2/PD2/wiki/Skills#amazon)
   * [Assassin](https://github.com/ProjectDiablo2/PD2/wiki/Skills#assassin)
   * [Barbarian](https://github.com/ProjectDiablo2/PD2/wiki/Skills#barbarian)
@@ -9,7 +10,6 @@ Project Diablo 2 Wiki
   * [Necromancer](https://github.com/ProjectDiablo2/PD2/wiki/Skills#necromancer)
   * [Paladin](https://github.com/ProjectDiablo2/PD2/wiki/Skills#paladin)
   * [Sorceress](https://github.com/ProjectDiablo2/PD2/wiki/Skills#sorceress)
-* [Skills](https://github.com/ProjectDiablo2/PD2/wiki/Skills)
 * [Items](https://github.com/ProjectDiablo2/PD2/wiki/Items)
 * [Monsters](https://github.com/ProjectDiablo2/PD2/wiki/Monsters)
 * [Mercenaries](https://github.com/ProjectDiablo2/PD2/wiki/Mercenaries)
