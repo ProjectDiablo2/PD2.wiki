@@ -2,7 +2,7 @@
 *Wiki is work in progress. All information is taken from SenpaiSomething's [Twitch](https://www.twitch.tv/SenpaiSomething) streams and [/r/ProjectDiablo2](https://www.reddit.com/r/ProjectDiablo2/) and may be subject to change.*
 
 * [ProjectDiablo2.com](https://projectdiablo2.com)
-* [PD2 Discord](https://discord.gg/zcwSf3A)
+* [PD2 Discord](https://discord.gg/RgX4MWu)
 
 
 
