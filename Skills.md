@@ -1,4 +1,5 @@
 ## Amazon
+### Valkyrie
 ### Powerstrike
 [Powerstrike](https://clips.twitch.tv/SparklingReliableWolverineFreakinStinkin)
 ### Strafe
@@ -20,6 +21,11 @@ https://www.reddit.com/r/ProjectDiablo2/comments/hpvhqu/arctic_blast_range_incre
 [Grizzly Bear has a large aoe cleave now and Ravens have a small splash as well as Ravens, both Wolves and Grizzly now synergize for a full summon druid experience](https://www.reddit.com/r/ProjectDiablo2/comments/hprcym/grizzly_bear_has_a_large_aoe_cleave_now_and/)
 ### Twister
 [Twister](https://www.reddit.com/r/ProjectDiablo2/comments/gqme77/first_monday_teaser_twister_rework_reveal/)
+## Necromancer
+### Golems
+
+### Blood Warp
+Uses HP to teleport
 ## Paladin
 ### Holy Light
 https://www.reddit.com/r/ProjectDiablo2/comments/gzdif4/monday_teaser_3_healadin_single_target_heal_holy/
