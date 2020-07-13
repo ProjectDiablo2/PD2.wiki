@@ -1,0 +1,15 @@
+# Amazon
+
+# Assassin
+
+# Barbarian
+
+# Druid
+
+# Necromancer
+
+# Paladin
+
+
+# Sorceress
+
