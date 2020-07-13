@@ -13,5 +13,5 @@ Project Diablo 2 Wiki
 * [Items](https://github.com/ProjectDiablo2/PD2/wiki/Items)
 * [Monsters](https://github.com/ProjectDiablo2/PD2/wiki/Monsters)
 * [Mercenaries](https://github.com/ProjectDiablo2/PD2/wiki/Mercenaries)
-* [End Game](https://github.com/ProjectDiablo2/PD2/wiki/EndGame)
+* [End Game](https://github.com/ProjectDiablo2/PD2/wiki/End-Game)
 * [Quality of Life](https://github.com/ProjectDiablo2/PD2/wiki/Quality-of-Life)
