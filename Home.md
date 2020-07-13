@@ -1,0 +1,26 @@
+# Project Diablo 2 Wiki
+*Wiki is work in progress. All information is taken from SenpaiSomething's [Twitch](https://www.twitch.tv/SenpaiSomething) streams and [/r/ProjectDiablo2](https://www.reddit.com/r/ProjectDiablo2/) and may be subject to change.*
+
+* [ProjectDiablo2.com](https://projectdiablo2.com)
+* [PD2 Discord](https://discord.gg/zcwSf3A)
+
+
+
+# Frequently Asked Questions
+**What is the release date?**
+
+Release date is TBD. Latest estimation is September release with a beta few weeks before.
+
+**Will PD2 be free to play?**
+
+Yes, PD2 is a free mod, however you will need a legit copy of Lord of Destruction from Battle.net
+
+**What will be the resolution?**
+
+1068x600
+
+**What makes PD2 different from other mods?**
+> PD2 is nothing like any mod out there currently outside of some similarities in UI that can be found amongst many mods as the code behind it has been open sourced as well as a couple small things inspired by other ARPG's such as corruptions and vaal orbs or maps besides that the changes we've made so far > are things I would have only dreamed of before starting this project
+
+**Will it be available in Single Player?**
+Yes
