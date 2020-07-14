@@ -25,3 +25,7 @@ Yes, PD2 is a free mod, however you will need a legit copy of Lord of Destructio
 **Will it be available in Single Player?**
 
 Yes
+
+**What is the droprate?**
+
+At the moment, it is players 5 loot that scales up with more players.
