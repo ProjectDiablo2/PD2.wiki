@@ -3,6 +3,8 @@
 ### Powerstrike
 [Powerstrike](https://clips.twitch.tv/SparklingReliableWolverineFreakinStinkin)
 ### Strafe
+No Next Hit Delay and only 5 attacks instead of 10 to stop locking you in place
+
 [Strafe](https://www.reddit.com/r/ProjectDiablo2/comments/h9x9dm/monday_teaser_4_strafe_rework_for_no_next_hit/)
 ### Inner Sight
 ### Slow Missiles
@@ -13,14 +15,23 @@
 ### Throwing Mastery, Battle Cry, Iron Skin, Pole Arm and Spear Mastery, Combat Reflexes, General Mastery, Battle Command
 ![](https://i.redd.it/f9sb74o11ea51.png)
 ### Grim Ward
-[Grim Ward](https://www.reddit.com/r/ProjectDiablo2/comments/hmi5a0/monday_teaser_7_grim_ward_rework_project_diablo_2/)
+We wanted to make grim ward more useful so it now fits in to two roles
+
+1. More party oriented for if you want to build something to help push group content
+2. It has flat attack rating to help undergeared barbarians who need to gain an early AR boost
+
+Its Radius, Damage and Flat Attack Rating will all scale with levels for example it currently reaches 26.6 yards at level 29 (alpha values which may change)
+[Grim Ward - reddit thread](https://www.reddit.com/r/ProjectDiablo2/comments/hmi5a0/monday_teaser_7_grim_ward_rework_project_diablo_2/)
 ### Leap Attack
-[Leap Attack Reworked](https://www.reddit.com/r/ProjectDiablo2/comments/he9xxw/monday_teaser_5_leap_attack_reworked_to_deal/)
+Reworked to deal weapon based damage in an AoE upon landing
+
+[Leap Attack - reddit thread](https://www.reddit.com/r/ProjectDiablo2/comments/he9xxw/monday_teaser_5_leap_attack_reworked_to_deal/)
 ### Whirlwind
 > We've reworked it so far to have better movespeed scaling, so frw will increase your movement speed while in WW and we've also reverted the attack rate to the classic style with a flat amount of hits instead of scaling off your weapon ias
 ## Druid
 ### Arctic Blast
-https://www.reddit.com/r/ProjectDiablo2/comments/hpvhqu/arctic_blast_range_increased/
+> the aoe has been increased and travel speed increased as well
+[Arctic Blast - reddit thread](https://www.reddit.com/r/ProjectDiablo2/comments/hpvhqu/arctic_blast_range_increased/)
 ### Grizzly Bear & Ravens
 [Grizzly Bear has a large aoe cleave now and Ravens have a small splash as well as Ravens, both Wolves and Grizzly now synergize for a full summon druid experience](https://www.reddit.com/r/ProjectDiablo2/comments/hprcym/grizzly_bear_has_a_large_aoe_cleave_now_and/)
 ### Twister
