@@ -36,4 +36,4 @@ At the moment, it is players 5 loot that scales up with more players.
 
 **Where will the servers be located?**
 
-This is TBD. We will have a better idea closer to launch. If you would like to suppoert a server, please contact SenpaiSomething through our [PD2 Discord](https://discord.gg/RgX4MWu)
+This is TBD. We will have a better idea closer to launch. If you would like to support a server, please contact SenpaiSomething through our [PD2 Discord](https://discord.gg/RgX4MWu)
