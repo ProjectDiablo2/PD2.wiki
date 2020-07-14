@@ -4,6 +4,8 @@
 [Powerstrike](https://clips.twitch.tv/SparklingReliableWolverineFreakinStinkin)
 ### Strafe
 [Strafe](https://www.reddit.com/r/ProjectDiablo2/comments/h9x9dm/monday_teaser_4_strafe_rework_for_no_next_hit/)
+### Inner Sight
+### Slow Missiles
 ## Assassin
 ### Lightning Sentry
 [Lightning Sentry reworked to Chain Lightning Sentry](https://clips.twitch.tv/AlluringGoldenSeahorseTheThing)
@@ -14,6 +16,8 @@
 [Grim Ward](https://www.reddit.com/r/ProjectDiablo2/comments/hmi5a0/monday_teaser_7_grim_ward_rework_project_diablo_2/)
 ### Leap Attack
 [Leap Attack Reworked](https://www.reddit.com/r/ProjectDiablo2/comments/he9xxw/monday_teaser_5_leap_attack_reworked_to_deal/)
+### Whirlwind
+> We've reworked it so far to have better movespeed scaling, so frw will increase your movement speed while in WW and we've also reverted the attack rate to the classic style with a flat amount of hits instead of scaling off your weapon ias
 ## Druid
 ### Arctic Blast
 https://www.reddit.com/r/ProjectDiablo2/comments/hpvhqu/arctic_blast_range_increased/
