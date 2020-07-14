@@ -21,6 +21,7 @@ We wanted to make grim ward more useful so it now fits in to two roles
 2. It has flat attack rating to help undergeared barbarians who need to gain an early AR boost
 
 Its Radius, Damage and Flat Attack Rating will all scale with levels for example it currently reaches 26.6 yards at level 29 (alpha values which may change)
+
 [Grim Ward - reddit thread](https://www.reddit.com/r/ProjectDiablo2/comments/hmi5a0/monday_teaser_7_grim_ward_rework_project_diablo_2/)
 ### Leap Attack
 Reworked to deal weapon based damage in an AoE upon landing
@@ -31,9 +32,11 @@ Reworked to deal weapon based damage in an AoE upon landing
 ## Druid
 ### Arctic Blast
 > the aoe has been increased and travel speed increased as well
+
 [Arctic Blast - reddit thread](https://www.reddit.com/r/ProjectDiablo2/comments/hpvhqu/arctic_blast_range_increased/)
 ### Grizzly Bear & Ravens
 has a large aoe cleave now and Ravens have a small splash as well as Ravens, both Wolves and Grizzly now synergize for a full summon druid experience
+
 [Grizzly Bear & Ravens - reddit thread](https://www.reddit.com/r/ProjectDiablo2/comments/hprcym/grizzly_bear_has_a_large_aoe_cleave_now_and/)
 ### Twister
 This change allows twister to scale its twister amount with levels and increases the move speed while still giving it a ''slow down'' effect towards the end so the projectile speed reduces as it gets further away from the druid creating a burst of wind feel.
@@ -54,6 +57,7 @@ Uses HP to teleport
 [Chaos Run of new skill Ice Barrage](https://www.reddit.com/r/ProjectDiablo2/comments/h80wwg/chaos_run_of_new_skill_ice_barrage/)
 ### Meteor
 The delay has been reduced, Cooldown reduced, Synergies changed to become a 100 point build, Duration of the fire damage per second aoe has been reduced but damage increased and part of the meteors impact damage has been changed to physical.
+
 [Meteor - reddit thread](https://www.reddit.com/r/ProjectDiablo2/comments/guw63k/monday_teaser_2_meteor_rework_reveal/)
 ### Teleport
 Teleport changed to reduce player damage by a percentage for 1.5 seconds after you teleport.
