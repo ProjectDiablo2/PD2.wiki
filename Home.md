@@ -33,3 +33,6 @@ Yes we plan on supporting PvP however, it most likely won't be available for Sea
 **What is the droprate?**
 
 At the moment, it is players 5 loot that scales up with more players.
+
+**Where will the servers be located?**
+This is TBD. We will have a better idea closer to launch. If you would like to suppoert a server, please contact SenpaiSomething through our [PD2 Discord](https://discord.gg/RgX4MWu)
