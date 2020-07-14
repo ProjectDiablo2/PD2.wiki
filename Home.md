@@ -26,6 +26,10 @@ Yes, PD2 is a free mod, however you will need a purchased copy of Lord of Destru
 
 Yes
 
+**Will PvP be supported?**
+
+Yes we plan on supporting PvP however, it most likely won't be available for Season 1.
+
 **What is the droprate?**
 
 At the moment, it is players 5 loot that scales up with more players.
