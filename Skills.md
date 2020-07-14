@@ -33,9 +33,12 @@ Reworked to deal weapon based damage in an AoE upon landing
 > the aoe has been increased and travel speed increased as well
 [Arctic Blast - reddit thread](https://www.reddit.com/r/ProjectDiablo2/comments/hpvhqu/arctic_blast_range_increased/)
 ### Grizzly Bear & Ravens
-[Grizzly Bear has a large aoe cleave now and Ravens have a small splash as well as Ravens, both Wolves and Grizzly now synergize for a full summon druid experience](https://www.reddit.com/r/ProjectDiablo2/comments/hprcym/grizzly_bear_has_a_large_aoe_cleave_now_and/)
+has a large aoe cleave now and Ravens have a small splash as well as Ravens, both Wolves and Grizzly now synergize for a full summon druid experience
+[Grizzly Bear & Ravens - reddit thread](https://www.reddit.com/r/ProjectDiablo2/comments/hprcym/grizzly_bear_has_a_large_aoe_cleave_now_and/)
 ### Twister
-[Twister](https://www.reddit.com/r/ProjectDiablo2/comments/gqme77/first_monday_teaser_twister_rework_reveal/)
+This change allows twister to scale its twister amount with levels and increases the move speed while still giving it a ''slow down'' effect towards the end so the projectile speed reduces as it gets further away from the druid creating a burst of wind feel.
+
+[Twister - reddit thread](https://www.reddit.com/r/ProjectDiablo2/comments/gqme77/first_monday_teaser_twister_rework_reveal/)
 ## Necromancer
 ### Golems
 
@@ -43,14 +46,15 @@ Reworked to deal weapon based damage in an AoE upon landing
 Uses HP to teleport
 ## Paladin
 ### Holy Light
-https://www.reddit.com/r/ProjectDiablo2/comments/gzdif4/monday_teaser_3_healadin_single_target_heal_holy/
+[Single Target Heal](https://www.reddit.com/r/ProjectDiablo2/comments/gzdif4/monday_teaser_3_healadin_single_target_heal_holy/)
 ### Holy Nova
-[Holy Nova](https://www.reddit.com/r/ProjectDiablo2/comments/gplz27/holy_nova/)
+[AoE Heal](https://www.reddit.com/r/ProjectDiablo2/comments/gplz27/holy_nova/)
 ## Sorceress
 ### Ice Barrage
 [Chaos Run of new skill Ice Barrage](https://www.reddit.com/r/ProjectDiablo2/comments/h80wwg/chaos_run_of_new_skill_ice_barrage/)
 ### Meteor
-https://www.reddit.com/r/ProjectDiablo2/comments/guw63k/monday_teaser_2_meteor_rework_reveal/
+The delay has been reduced, Cooldown reduced, Synergies changed to become a 100 point build, Duration of the fire damage per second aoe has been reduced but damage increased and part of the meteors impact damage has been changed to physical.
+[Meteor - reddit thread](https://www.reddit.com/r/ProjectDiablo2/comments/guw63k/monday_teaser_2_meteor_rework_reveal/)
 ### Teleport
 Teleport changed to reduce player damage by a percentage for 1.5 seconds after you teleport.
 
