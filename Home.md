@@ -13,11 +13,11 @@ The release date is still TBD. The team is shooting for end of summer early fall
 
 **Will PD2 be free to play?**
 
-Yes, PD2 is a free mod, however you will need a legit copy of Lord of Destruction from Battle.net
+Yes, PD2 is a free mod, however you will need a purchased copy of Lord of Destruction from Battle.net
 
 **What will be the resolution?**
 
-1068x600
+1068x600 25fps
 
 **What makes PD2 different from other mods?**
 > PD2 is nothing like any mod out there currently outside of some similarities in UI that can be found amongst many mods as the code behind it has been open sourced as well as a couple small things inspired by other ARPG's such as corruptions and vaal orbs or maps besides that the changes we've made so far are things I would have only dreamed of before starting this project
