@@ -1,4 +1,4 @@
-## Amazon
+# Amazon
 ### Valkyrie
 ### Powerstrike
 [Powerstrike](https://clips.twitch.tv/SparklingReliableWolverineFreakinStinkin)
@@ -8,10 +8,10 @@ No Next Hit Delay and only 5 attacks instead of 10 to stop locking you in place
 [Strafe](https://www.reddit.com/r/ProjectDiablo2/comments/h9x9dm/monday_teaser_4_strafe_rework_for_no_next_hit/)
 ### Inner Sight
 ### Slow Missiles
-## Assassin
+# Assassin
 ### Lightning Sentry
 [Lightning Sentry reworked to Chain Lightning Sentry](https://clips.twitch.tv/AlluringGoldenSeahorseTheThing)
-## Barbarian
+# Barbarian
 ### Throwing Mastery, Battle Cry, Iron Skin, Pole Arm and Spear Mastery, Combat Reflexes, General Mastery, Battle Command
 ![](https://i.redd.it/f9sb74o11ea51.png)
 ### Grim Ward
@@ -29,7 +29,7 @@ Reworked to deal weapon based damage in an AoE upon landing
 [Leap Attack - reddit thread](https://www.reddit.com/r/ProjectDiablo2/comments/he9xxw/monday_teaser_5_leap_attack_reworked_to_deal/)
 ### Whirlwind
 > We've reworked it so far to have better movespeed scaling, so frw will increase your movement speed while in WW and we've also reverted the attack rate to the classic style with a flat amount of hits instead of scaling off your weapon ias
-## Druid
+# Druid
 ### Arctic Blast
 > the aoe has been increased and travel speed increased as well
 
@@ -42,17 +42,18 @@ has a large aoe cleave now and Ravens have a small splash as well as Ravens, bot
 This change allows twister to scale its twister amount with levels and increases the move speed while still giving it a ''slow down'' effect towards the end so the projectile speed reduces as it gets further away from the druid creating a burst of wind feel.
 
 [Twister - reddit thread](https://www.reddit.com/r/ProjectDiablo2/comments/gqme77/first_monday_teaser_twister_rework_reveal/)
-## Necromancer
+# Necromancer
 ### Golems
 
 ### Blood Warp
 Uses HP to teleport
-## Paladin
+# Paladin
 ### Holy Light
 [Single Target Heal](https://www.reddit.com/r/ProjectDiablo2/comments/gzdif4/monday_teaser_3_healadin_single_target_heal_holy/)
 ### Holy Nova
 [AoE Heal](https://www.reddit.com/r/ProjectDiablo2/comments/gplz27/holy_nova/)
-## Sorceress
+
+# Sorceress
 ### Ice Barrage
 [Chaos Run of new skill Ice Barrage](https://www.reddit.com/r/ProjectDiablo2/comments/h80wwg/chaos_run_of_new_skill_ice_barrage/)
 ### Meteor
