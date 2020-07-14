@@ -14,4 +14,5 @@ Project Diablo 2 Wiki
 * [Monsters](https://github.com/ProjectDiablo2/PD2/wiki/Monsters)
 * [Mercenaries](https://github.com/ProjectDiablo2/PD2/wiki/Mercenaries)
 * [End Game](https://github.com/ProjectDiablo2/PD2/wiki/End-Game)
+* [Crafting](https://github.com/ProjectDiablo2/PD2/wiki/Crafting)
 * [Quality of Life](https://github.com/ProjectDiablo2/PD2/wiki/Quality-of-Life)
