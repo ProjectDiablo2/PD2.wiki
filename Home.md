@@ -3,6 +3,7 @@
 
 * [ProjectDiablo2.com](https://projectdiablo2.com)
 * [PD2 Discord](https://discord.gg/RgX4MWu)
+* [PD2 Reddit](https://www.reddit.com/r/ProjectDiablo2/)
 
 
 
