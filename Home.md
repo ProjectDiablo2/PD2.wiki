@@ -33,7 +33,9 @@ Yes we plan on supporting PvP however, it most likely won't be available for Sea
 
 **What is the droprate?**
 
-At the moment, it is players 5 loot that scales up with more players.
+At the moment, it is players 5 loot that scales up with more players.  
+
+[Detailed Loot explanation](https://discordapp.com/channels/701658302085595158/701658302085595161/728006293155217409)
 
 **Where will the servers be located?**
 
