@@ -8,18 +8,6 @@
 
 
 ## Frequently Asked Questions
-**What is the release date?**
-
-The release date is still TBD. The team is shooting for end of summer early fall.
-
-**Will PD2 be free to play?**
-
-Yes, PD2 is a free mod, however you will need a purchased copy of Lord of Destruction from Battle.net
-
-**What will be the resolution?**
-
-Widescreen 1068x600 25fps
-
 **Why play Project Diablo 2?**
 
 PD2 aims to maintain the Lord of Destruction experience and provide consistent ladder resets while improving on the game as if development never ceased.
@@ -34,6 +22,19 @@ PD2 aims to maintain the Lord of Destruction experience and provide consistent l
 Along with these changes, Project Diablo 2 also bring many fan favourite features from other games & mods such as the Quality of Life changes open sourced by the Slash Diablo team and the Corruption mechanic from Path of Exile. 
 
 For more information, visit [ProjectDiablo2.com](https://www.projectdiablo2.com/), [PD2 Discord](https://discord.gg/RgX4MWu), [PD2 Dev Stream VoD](https://www.twitch.tv/senpaisomething) , or [PD2 Subreddit](https://www.reddit.com/r/projectdiablo2)
+
+
+**What is the release date?**
+
+The release date is still TBD. The team is shooting for end of summer early fall.
+
+**Will PD2 be free to play?**
+
+Yes, PD2 is a free mod, however you will need a purchased copy of Lord of Destruction from Battle.net
+
+**What will be the resolution?**
+
+Widescreen 1068x600 25fps
 
 **Will it be available in Single Player?**
 
