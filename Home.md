@@ -1,6 +1,10 @@
 # Project Diablo 2 Wiki
 *Wiki is work in progress. All information is taken from SenpaiSomething's [Twitch](https://www.twitch.tv/SenpaiSomething) streams and [/r/ProjectDiablo2](https://www.reddit.com/r/ProjectDiablo2/) and may be subject to change.*
 
+![](https://styles.redditmedia.com/t5_2kkfny/styles/communityIcon_03lu1jgto0751.png?width=256&s=9c10e42dc78d86e77ae02168053d695b139889d7)
+
+
+
 * [ProjectDiablo2.com](https://projectdiablo2.com)
 * [PD2 Discord](https://discord.gg/RgX4MWu)
 * [PD2 Reddit](https://www.reddit.com/r/ProjectDiablo2/)
