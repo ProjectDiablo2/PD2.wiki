@@ -44,7 +44,9 @@ This change allows twister to scale its twister amount with levels and increases
 [Twister - reddit thread](https://www.reddit.com/r/ProjectDiablo2/comments/gqme77/first_monday_teaser_twister_rework_reveal/)
 # Necromancer
 ### Golems
+Clay golems now have melee splash.
 
+Fire golems now have Holy Fire Aura
 ### Blood Warp
 Uses HP to teleport
 # Paladin
