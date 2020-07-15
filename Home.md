@@ -20,8 +20,20 @@ Yes, PD2 is a free mod, however you will need a purchased copy of Lord of Destru
 
 Widescreen 1068x600 25fps
 
-**What makes PD2 different from other mods?**
-> PD2 is nothing like any mod out there currently outside of some similarities in UI that can be found amongst many mods as the code behind it has been open sourced as well as a couple small things inspired by other ARPG's such as corruptions and vaal orbs or maps besides that the changes we've made so far are things I would have only dreamed of before starting this project
+**Why play Project Diablo 2?**
+
+PD2 aims to maintain the Lord of Destruction experience and provide consistent ladder resets while improving on the game as if development never ceased.
+* **Updates and ladder reset every 4 months**- PD2 will be worked on <ins>full-time</ins> and will bring <ins>consistent</ins> updates.
+* **Increased build diversity & Item rebalances** - PD2 aims to review <ins>every single item and skill</ins> and give it a purpose.
+* **New end game content**: 
+   * At least <ins>6 new maps</ins> for solo end game content.
+   * Extremely difficult group based map called <ins>Dungeons</ins> for those who enjoy a challenge for bonus experience. Dungeons will require teamwork and variety of composition such as supports, tanks, or summoners and damage dealers to clear.
+   * PD2 will still maintain the appeal to farm all of the original Lord of Destruction content, even incentivizing to farm more LoD areas.
+* **PvP Support** (coming after season 1) - <ins>PvP tournaments</ins>
+
+Along with these changes, Project Diablo 2 also bring many fan favourite features from other games & mods such as the Quality of Life changes open sourced by the Slash Diablo team and the Corruption mechanic from Path of Exile. 
+
+For more information, visit [ProjectDiablo2.com](https://www.projectdiablo2.com/), [PD2 Discord](https://discord.gg/RgX4MWu), [PD2 Dev Stream VoD](https://www.twitch.tv/senpaisomething) , or [PD2 Subreddit](https://www.reddit.com/r/projectdiablo2)
 
 **Will it be available in Single Player?**
 
