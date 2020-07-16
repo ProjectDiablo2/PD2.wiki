@@ -1,4 +1,4 @@
-## PD2 Wiki is currently incomplete and work in progress. All information is taken from SenpaiSomething's [Twitch](https://www.twitch.tv/SenpaiSomething) streams, [Discord](https://discord.gg/RgX4MWu), and [/r/ProjectDiablo2](https://www.reddit.com/r/ProjectDiablo2/). Please be aware that these are ALPHA values and may be subject to change at any time. 
+## PD2 Wiki is currently incomplete and work in progress. All information has been taken from SenpaiSomething's [Twitch](https://www.twitch.tv/SenpaiSomething) streams, [Discord](https://discord.gg/RgX4MWu), and [/r/ProjectDiablo2](https://www.reddit.com/r/ProjectDiablo2/). Please be aware that these are ALPHA values and may be subject to change at any time. 
 ![]()
 # Uniques
 ## Amulets
@@ -33,6 +33,10 @@
 ![](https://raw.githubusercontent.com/ProjectDiablo2/PD2/images/kiras_guardian.jpg)
 ### Spirit Keeper
 ![](https://raw.githubusercontent.com/ProjectDiablo2/PD2/images/spirit_keeper.jpg)
+
+* Image is missing roll variable for Druid skills. It can roll either +1 or +2.
+* This item gives +2 to a random Druid skill. The item in the image has rolled Shock Wave for the Druid skill
+* 22% is incorrect for Cold Absorb. It should roll between 5% and 15%
 ## Off-Hand
 ### Visceratuant
 ![](https://raw.githubusercontent.com/ProjectDiablo2/PD2/images/visceratuant.jpg)
@@ -46,7 +50,7 @@
 ![](https://raw.githubusercontent.com/ProjectDiablo2/PD2/images/mang_songs_lesson.jpg)
 ### Skull Collector
 ![](https://raw.githubusercontent.com/ProjectDiablo2/PD2/images/skull_collector.jpg)
-
+* Can roll +1 or +2 Necromancer Skill
 # Sets
 ## Berserker's
 ![](https://raw.githubusercontent.com/ProjectDiablo2/PD2/images/berserkers_hatchet.jpg)
