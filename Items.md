@@ -1,28 +1,71 @@
 ## PD2 Wiki is currently incomplete and work in progress. All information is taken from SenpaiSomething's [Twitch](https://www.twitch.tv/SenpaiSomething) streams, [Discord](https://discord.gg/RgX4MWu), and [/r/ProjectDiablo2](https://www.reddit.com/r/ProjectDiablo2/). Please be aware that these are ALPHA values and may be subject to change at any time. 
-## Uniques
-### Nature's Peace Ring
-![](https://i.imgur.com/Cnumncr.png)
-### Templar's Might Sacred Armor
-![](https://i.imgur.com/p2DIpKY.png)
-### Silks of the Victor
-![](https://i.imgur.com/prfFAvC.png)
+![]()
+## Amulets
+## Armors
+### Atma's Wail
+![](https://raw.githubusercontent.com/ProjectDiablo2/PD2/images/atmas_wail.jpg)
 ### Blinkbat's Form
 ![](https://i.imgur.com/djEalVf.png)
+### Rattlecage
+![](https://raw.githubusercontent.com/ProjectDiablo2/PD2/images/rattlecage.JPG)
+### Silks of the Victor
+![](https://i.imgur.com/prfFAvC.png)
+### Sparkling Mail
+![](https://raw.githubusercontent.com/ProjectDiablo2/PD2/images/sparkling_mail.jpg)
+### The Spirit Shroud
+ ![](https://i.imgur.com/3ruDdT0.png)
+### Templar's Might Sacred Armor
+![](https://i.imgur.com/p2DIpKY.png)
+### Venom Ward
+![](https://raw.githubusercontent.com/ProjectDiablo2/PD2/images/venom%20ward.jpg)
+## Belts
+### Arachnid Mesh
+![](https://raw.githubusercontent.com/ProjectDiablo2/PD2/images/arachnid_mesh.jpg)
 ### Lenymo Sash
  ![](https://i.imgur.com/n60LfUG.png)
 ### Snakecord
  ![](https://i.imgur.com/0FKEJHG.png)
-### The Spirit Shroud
- ![](https://i.imgur.com/3ruDdT0.png)
-### Shako
-[Green Shako](https://preview.redd.it/5qnrjrrs7v151.png?width=1024&auto=webp&s=fe1352275ca6ecc37c537e4f5e295261b40cc78c)
+## Boots
+## Gloves
+## Helmets
+### Kira's Guardian
+![](https://raw.githubusercontent.com/ProjectDiablo2/PD2/images/kiras_guardian.jpg)
+### Spirit Keeper
+![](https://raw.githubusercontent.com/ProjectDiablo2/PD2/images/spirit_keeper.jpg)
+## Off-Hand
+### Visceratuant
+![](https://raw.githubusercontent.com/ProjectDiablo2/PD2/images/visceratuant.jpg)
+### Wall of the Eyeless
+![](https://raw.githubusercontent.com/ProjectDiablo2/PD2/images/wall_of_the_eyeless.jpg)
+## Rings
+### Nature's Peace Ring
+![](https://i.imgur.com/Cnumncr.png)
+## Weapons
+### Mang Song's Lessons
+![](https://raw.githubusercontent.com/ProjectDiablo2/PD2/images/mang_songs_lesson.jpg)
+### Skull Collector
+![](https://raw.githubusercontent.com/ProjectDiablo2/PD2/images/skull_collector.jpg)
+
+
 ## Sets
-### Bul-Kathos' Death Band Ring
+### Berserker's
+![](https://raw.githubusercontent.com/ProjectDiablo2/PD2/images/berserkers_hatchet.jpg)
+![](https://raw.githubusercontent.com/ProjectDiablo2/PD2/images/berserkers_hauberk.jpg)
+![](https://raw.githubusercontent.com/ProjectDiablo2/PD2/images/berserkers_headgear.jpg)
+### Bul-Kathos'
 ![](https://i.imgur.com/5QiAaEo.png)
+### Tancred's
+![](https://raw.githubusercontent.com/ProjectDiablo2/PD2/images/tancreds_crowbill.jpg)
+![](https://raw.githubusercontent.com/ProjectDiablo2/PD2/images/tancreds_hobnails.jpg)
+![](https://raw.githubusercontent.com/ProjectDiablo2/PD2/images/tancreds_skull.jpg)
 ## Bases
 ## Runewords
 * All Polearm runewords can now be made in Spears.
-### Spirit
+### Eternity
+![](https://raw.githubusercontent.com/ProjectDiablo2/PD2/images/rw_eternity.jpg)
+### Spirit - Shield
+![](https://raw.githubusercontent.com/ProjectDiablo2/PD2/images/rw_spirit.jpg)
+### Eternity
 ## Runes
 ## Gems
 ### Worldstone Shard
