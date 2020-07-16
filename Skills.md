@@ -1,4 +1,4 @@
-## PD2 Wiki is currently incomplete and work in progress. All information is taken from SenpaiSomething's [Twitch](https://www.twitch.tv/SenpaiSomething) streams, [Discord](https://discord.gg/RgX4MWu), and [/r/ProjectDiablo2](https://www.reddit.com/r/ProjectDiablo2/). Please be aware that these are ALPHA values and may be subject to change at any time. 
+## PD2 Wiki is currently incomplete and work in progress. All information has been taken from SenpaiSomething's [Twitch](https://www.twitch.tv/SenpaiSomething) streams, [Discord](https://discord.gg/RgX4MWu), and [/r/ProjectDiablo2](https://www.reddit.com/r/ProjectDiablo2/). Please be aware that these are ALPHA values and may be subject to change at any time. 
 
 # Amazon
 ### Avoid
@@ -75,12 +75,12 @@ Radius scales with skill points
 ### Whirlwind
 > We've reworked it so far to have better movespeed scaling, so frw will increase your movement speed while in WW and we've also reverted the attack rate to the classic style with a flat amount of hits instead of scaling off your weapon ias
 # Druid
-### Armageddon
-Less AoE but more concentrated to character location
 ### Arctic Blast
 > the aoe has been increased and travel speed increased as well
 
 [Arctic Blast - reddit thread](https://www.reddit.com/r/ProjectDiablo2/comments/hpvhqu/arctic_blast_range_increased/)
+### Armageddon
+Less AoE but more concentrated to character location
 ### Grizzly Bear & Ravens
 has a large aoe cleave now and Ravens have a small splash as well as Ravens, both Wolves and Grizzly now synergize for a full summon druid experience
 [Grizzly Bear & Ravens - reddit thread](https://www.reddit.com/r/ProjectDiablo2/comments/hprcym/grizzly_bear_has_a_large_aoe_cleave_now_and/)
@@ -97,7 +97,7 @@ Moves faster and then slows down. Does not stun anymore. Gain twisters with adde
 [Twister - reddit thread](https://www.reddit.com/r/ProjectDiablo2/comments/gqme77/first_monday_teaser_twister_rework_reveal/)
 # Necromancer
 ### Blood Warp
-Consume max hp to teleport
+Consume max HP to teleport
 
 Cooldown can be reduced down to 0 with enough points
 ### Clay Golem
