@@ -1,5 +1,6 @@
 ## PD2 Wiki is currently incomplete and work in progress. All information is taken from SenpaiSomething's [Twitch](https://www.twitch.tv/SenpaiSomething) streams, [Discord](https://discord.gg/RgX4MWu), and [/r/ProjectDiablo2](https://www.reddit.com/r/ProjectDiablo2/). Please be aware that these are ALPHA values and may be subject to change at any time. 
 ![]()
+# Uniques
 ## Amulets
 ## Armors
 ### Atma's Wail
@@ -46,27 +47,25 @@
 ### Skull Collector
 ![](https://raw.githubusercontent.com/ProjectDiablo2/PD2/images/skull_collector.jpg)
 
-
-## Sets
-### Berserker's
+# Sets
+## Berserker's
 ![](https://raw.githubusercontent.com/ProjectDiablo2/PD2/images/berserkers_hatchet.jpg)
 ![](https://raw.githubusercontent.com/ProjectDiablo2/PD2/images/berserkers_hauberk.jpg)
 ![](https://raw.githubusercontent.com/ProjectDiablo2/PD2/images/berserkers_headgear.jpg)
-### Bul-Kathos'
+## Bul-Kathos'
 ![](https://i.imgur.com/5QiAaEo.png)
-### Tancred's
+## Tancred's
 ![](https://raw.githubusercontent.com/ProjectDiablo2/PD2/images/tancreds_crowbill.jpg)
 ![](https://raw.githubusercontent.com/ProjectDiablo2/PD2/images/tancreds_hobnails.jpg)
 ![](https://raw.githubusercontent.com/ProjectDiablo2/PD2/images/tancreds_skull.jpg)
-## Bases
-## Runewords
+# Bases
+# Runewords
 * All Polearm runewords can now be made in Spears.
-### Eternity
+## Eternity
 ![](https://raw.githubusercontent.com/ProjectDiablo2/PD2/images/rw_eternity.jpg)
-### Spirit - Shield
+## Spirit - Shield
 ![](https://raw.githubusercontent.com/ProjectDiablo2/PD2/images/rw_spirit.jpg)
-### Eternity
-## Runes
-## Gems
-### Worldstone Shard
+# Runes
+# Gems
+## Worldstone Shard
 ![](https://i.imgur.com/zZ2hqpJ.png)
