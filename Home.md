@@ -43,6 +43,9 @@ Yes, PD2 is a free mod, however you will need a purchased copy of Lord of Destru
 
 Widescreen 1068x600 25fps
 
+**Will there be a place to trade outside of the game?**
+
+Yes, it wont be fully featured with APIs from the start but we will provide a trade website.
 
 **Will it be available in Single Player?**
 
