@@ -53,7 +53,8 @@ Valkyries cast reworked [Powerstrike](https://github.com/ProjectDiablo2/PD2/wiki
 ![](https://i.redd.it/f9sb74o11ea51.png)
 ### Battle Orders
 Adds flat life instead of percentage
-
+### Double Throw
+Double throw makes each weapon bounce up to 5 times. Total of 10 combined
 ### Grim Ward
 We wanted to make grim ward more useful so it now fits in to two roles
 
