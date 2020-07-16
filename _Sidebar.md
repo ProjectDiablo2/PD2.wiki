@@ -1,7 +1,6 @@
 Project Diablo 2 Wiki
 
 * [Home](https://github.com/ProjectDiablo2/PD2/wiki/)
-* [Classes](https://github.com/ProjectDiablo2/PD2/wiki/Classes)
 * [Skills](https://github.com/ProjectDiablo2/PD2/wiki/Skills)
   * [Amazon](https://github.com/ProjectDiablo2/PD2/wiki/Skills#amazon)
   * [Assassin](https://github.com/ProjectDiablo2/PD2/wiki/Skills#assassin)
