@@ -14,11 +14,14 @@
  ![](https://i.imgur.com/0FKEJHG.png)
 ### The Spirit Shroud
  ![](https://i.imgur.com/3ruDdT0.png)
+### Shako
+[Green Shako](https://preview.redd.it/5qnrjrrs7v151.png?width=1024&auto=webp&s=fe1352275ca6ecc37c537e4f5e295261b40cc78c)
 ## Sets
 ### Bul-Kathos' Death Band Ring
 ![](https://i.imgur.com/5QiAaEo.png)
 ## Bases
 ## Runewords
+* All Polearm runewords can now be made in Spears.
 ### Spirit
 ## Runes
 ## Gems
