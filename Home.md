@@ -1,5 +1,5 @@
 # Project Diablo 2 Wiki
-## PD2 Wiki is currently incomplete and work in progress. All information is taken from SenpaiSomething's [Twitch](https://www.twitch.tv/SenpaiSomething) streams, [Discord](https://discord.gg/RgX4MWu), and [/r/ProjectDiablo2](https://www.reddit.com/r/ProjectDiablo2/). Please be aware that these are ALPHA values and may be subject to change at any time. 
+## PD2 Wiki is currently incomplete and work in progress. All information has been taken from SenpaiSomething's [Twitch](https://www.twitch.tv/SenpaiSomething) streams, [Discord](https://discord.gg/RgX4MWu), and [/r/ProjectDiablo2](https://www.reddit.com/r/ProjectDiablo2/). Please be aware that these are ALPHA values and may be subject to change at any time. 
 
 ![](https://styles.redditmedia.com/t5_2kkfny/styles/communityIcon_03lu1jgto0751.png?width=256&s=9c10e42dc78d86e77ae02168053d695b139889d7)
 
