@@ -28,6 +28,8 @@
  ![](https://i.imgur.com/0FKEJHG.png)
 ## Boots
 ## Gloves
+### Dracul's Grasp
+Life tap is removed and replaced by increased attack speed
 ## Helmets
 ### Kira's Guardian
 ![](https://raw.githubusercontent.com/ProjectDiablo2/PD2/images/kiras_guardian.jpg)
