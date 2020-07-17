@@ -1,6 +1,7 @@
 ## PD2 Wiki is currently incomplete and work in progress. All information has been taken from SenpaiSomething's [Twitch](https://www.twitch.tv/SenpaiSomething) streams, [Discord](https://discord.gg/RgX4MWu), and [/r/ProjectDiablo2](https://www.reddit.com/r/ProjectDiablo2/). Please be aware that these are ALPHA values and may be subject to change at any time. 
 
 # Amazon
+* Reduced number of attacks on multiple attack skills(fend, jab, etc) so you dont get stuck in animation
 ### Avoid
 Now part of [Dodge](https://github.com/ProjectDiablo2/PD2/wiki/Skills#Dodge)
 ### Cold Arrow
@@ -20,9 +21,13 @@ Deals higher flat damage.
 
 Gain additional arrows with skill points
 ### Guided Arrow
-Guided Arrow pierces
+Guided Arrow pierces up to 3 hits.
 ### Inner Sight
 Added reduced attack rating
+### Magic Arrow
+Gains additional arrow every 10 points up to 6 
+
+Always pierces with flat scaling magic damage
 ### Pierce
 Unlocks at level 12
 ### Poison Javelin
@@ -113,12 +118,22 @@ Increases the amount of golems player can summon
 [AoE Heal](https://www.reddit.com/r/ProjectDiablo2/comments/gplz27/holy_nova/)
 
 # Sorceress
+### Blizzard
+1 sec cooldown. 
+
+Increased density
+### Chilling Armor
+When hit by ranged attack, cast Blizzard spike
+
+When hit by melee, chill attacker
 ### Ice Barrage
 [Chaos Run of new skill Ice Barrage](https://www.reddit.com/r/ProjectDiablo2/comments/h80wwg/chaos_run_of_new_skill_ice_barrage/)
 ### Meteor
 The delay has been reduced, Cooldown reduced, Synergies changed to become a 100 point build, Duration of the fire damage per second aoe has been reduced but damage increased and part of the meteors impact damage has been changed to physical.
 
 [Meteor - reddit thread](https://www.reddit.com/r/ProjectDiablo2/comments/guw63k/monday_teaser_2_meteor_rework_reveal/)
+### Frozen Orb
+.5 sec cooldown
 ### Teleport
 Teleport changed to reduce player damage by a percentage for 1.5 seconds after you teleport.
 
