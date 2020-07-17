@@ -60,7 +60,8 @@ Yes we plan on supporting PvP however, it most likely won't be available for Sea
 **What is the droprate?**
 
 At the moment, it is players 5 loot that scales up to ~p9 with more players.  
-Detailed Loot explanation taken from PD2 Discord
+
+Detailed Loot explanation taken from PD2 Discord by madinsane
 > ok let me clarify how the new drop system works, basically its p5 loot but still scales  with player count, this amount is much smaller than it previously would've been but as canight mentioned at p8 its around p9ish
 > first how does loot work baseline in vanilla? there are a large number of treasure classes which each have a selection of drop types with associated weightings, a nodrop value and rarity weightings and a number of picks.
 > rarity weightings quite simply are a set of chances for drops of items to be upgraded to a specific rarity
@@ -77,6 +78,8 @@ Detailed Loot explanation taken from PD2 Discord
 > The big difference between this and just setting loot to p8 or p5 is that more players will always increase loot but the relative difference between p1 and p8 are dramatically lower with p5 base loot and 8 players its close to p9 (though not exactly, its hard to give exact values as it ranges greatly between the different NoDrop chances) and since loot is capped at 6 per monster still it won't be as crazy an increase as it might initially seem.
 > In summary you still get overall loot increases from more players like vanilla but not as much so its not required but still rewarded and a solo player will still get significantly more loot than vanilla but a bit less than p8.
 
+> rune drops are different to vanilla.
+> im not going to call it linear because its not but its not as crazy as it was for vanilla for mid-high runes
 
 **Where will the servers be located?**
 
