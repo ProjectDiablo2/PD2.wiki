@@ -11,12 +11,23 @@ Extremely difficult group based map called Dungeons for those who enjoy a challe
 PD2 will still maintain the appeal to farm all of the original Lord of Destruction content, even incentivizing to farm more LoD areas.
 
 More lvl 85 zones
-
-Mini Uber areas are now lvl 85
+* Flayer Dungeon
+* Mini Uber areas are now lvl 85
 
 ## Ubers 
 ### Key Drops
-1 in 3 chance to drop
+Changed the way key farming works. Added secondary location for melee characters where teleport is disabled
+* Teleport enabled
+  * Black Marsh - The Countess
+  * Arcane Sanctuary - The Summoner
+  * Plains of Despair - Izual
+
+* Teleport disabled
+  * Cold Plains - Blood Raven
+  * Halls of the Dead - Blood Witch the Wild
+  * Halls of Vaught - Nihlathak
+
+1 in 3 chance to drop key
 
 Mini Ubers do not have 100% organ drop rate
 
