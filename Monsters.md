@@ -11,3 +11,7 @@ Immolation Arrow
 
 Pack of archers
 ### Blood Witch the Wild 
+### Nihlathak
+### The Countess
+### The Summoner
+### Izual
