@@ -96,6 +96,10 @@ Scales down to .5 seconds
 ### Molten Boulder
 Molten Boulder scales its movement speed with skill points.
 
+Removed Cooldown
+### Tornado
+Fixed hit box of Tornadoes
+
 ### Twister
 Moves faster and then slows down. Does not stun anymore. Gain twisters with added skill points.
 
