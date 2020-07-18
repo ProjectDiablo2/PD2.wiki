@@ -54,7 +54,7 @@ Yes
 
 **Will PvP be supported?**
 
-Yes we plan on supporting PvP however, it most likely won't be available for Season 1.
+Yes we plan on supporting PvP however, it most likely won't be balanced for Season 1.
 
 
 **What is the droprate?**
