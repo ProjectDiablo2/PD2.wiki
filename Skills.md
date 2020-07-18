@@ -107,6 +107,10 @@ Consume max HP to teleport
 Cooldown can be reduced down to 0 with enough points
 ### Clay Golem
 Clay Golems have melee splash.
+### Corpse Explosion
+Damage always deals 5-10% of corpse life
+
+Scaling flat physical and flat fire dmg
 ### Fire Golem
 Fire Golems have Holy Fire Aura
 ### Golem Mastery
@@ -126,14 +130,25 @@ Increased density
 When hit by ranged attack, cast Blizzard spike
 
 When hit by melee, chill attacker
+### Combustion
+Shoots a ring of Fire Balls around your character
+### Frozen Orb
+.5 sec cooldown
+### Greater Hydra
+Shoots Fire Ball
 ### Ice Barrage
 [Chaos Run of new skill Ice Barrage](https://www.reddit.com/r/ProjectDiablo2/comments/h80wwg/chaos_run_of_new_skill_ice_barrage/)
+### Lesser Hydra
+Unlocks at level 12
+
+Shoots Fire Bolt
 ### Meteor
 The delay has been reduced, Cooldown reduced, Synergies changed to become a 100 point build, Duration of the fire damage per second aoe has been reduced but damage increased and part of the meteors impact damage has been changed to physical.
 
 [Meteor - reddit thread](https://www.reddit.com/r/ProjectDiablo2/comments/guw63k/monday_teaser_2_meteor_rework_reveal/)
-### Frozen Orb
-.5 sec cooldown
+### Static
+Reduce Lightning resistance of enemies temporarily
+Can break immune
 ### Teleport
 Teleport changed to reduce player damage by a percentage for 1.5 seconds after you teleport.
 
