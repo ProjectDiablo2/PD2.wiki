@@ -12,7 +12,7 @@
 
 
 ## Frequently Asked Questions
-**Why play Project Diablo 2?**
+#### Why play Project Diablo 2?
 
 PD2 aims to maintain the Lord of Destruction experience and provide consistent ladder resets while improving on the game as if development never ceased.
 * **Updates and ladder reset every 4 months**- PD2 will be worked on <ins>full-time</ins> and will bring <ins>consistent</ins> updates.
@@ -29,35 +29,35 @@ For more information, visit [ProjectDiablo2.com](https://www.projectdiablo2.com/
 
 
 
-**What is the release date?**
+#### What is the release date?
 
 The release date is still TBD. The team is shooting for end of summer early fall.
 
 
-**Will PD2 be free to play?**
+#### Will PD2 be free to play?
 
 Yes, PD2 is a free mod, however you will need a purchased copy of Lord of Destruction from Battle.net
 
 
-**What will be the resolution?**
+#### What will be the resolution?
 
 Widescreen 1068x600 25fps
 
-**Will there be a place to trade outside of the game?**
+#### Will there be a place to trade outside of the game?
 
 Yes, it wont be fully featured with APIs from the start but we will provide a trade website.
 
-**Will it be available in Single Player?**
+#### Will it be available in Single Player?
 
 Yes
 
 
-**Will PvP be supported?**
+#### Will PvP be supported?
 
 Yes we plan on supporting PvP however, it most likely won't be balanced for Season 1.
 
 
-**What is the droprate?**
+#### What is the droprate?
 
 At the moment, it is players 5 loot that scales up to ~p9 with more players.  
 
@@ -81,6 +81,6 @@ Detailed Loot explanation taken from PD2 Discord by madinsane
 > rune drops are different to vanilla.
 > im not going to call it linear because its not but its not as crazy as it was for vanilla for mid-high runes
 
-**Where will the servers be located?**
+#### Where will the servers be located?
 
 This is TBD. We will have a better idea closer to launch. If you would like to support a server, please contact SenpaiSomething through our [PD2 Discord](https://discord.gg/RgX4MWu)
