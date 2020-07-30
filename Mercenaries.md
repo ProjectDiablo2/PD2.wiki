@@ -4,7 +4,14 @@
 * Act 1 mercenaries have baseline pierce
 * Auras have been updated
   * Act 1 Fire: Vigor
-* [Act 3 Caster Merc Changes](https://clips.twitch.tv/RichVastMeatloafStinkyCheese)
+* Act 3 mercenaries will have the following auras
+  * Prayer
+  * Cleansing
+  * Holy shock
+
+[A3 auras](https://www.twitch.tv/videos/690449508?t=0h57m26s)
+
+[Act 3 Caster Merc Changes](https://clips.twitch.tv/RichVastMeatloafStinkyCheese)
 
 * Mercenaries can now equip gloves, belt, and boots. (No jewelry)
 
