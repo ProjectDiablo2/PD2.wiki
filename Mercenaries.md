@@ -2,12 +2,15 @@
 
 * Mercenaries will now stay within range of character.
 * Act 1 mercenaries have baseline pierce
-* Auras have been updated
+* Auras have been updated. Will be same auras for Normal, Nightmare, and Hell.
   * Act 1 Fire: Vigor
-* Act 3 mercenaries will have the following auras
-  * Prayer
-  * Cleansing
-  * Holy shock
+  * Act 1 Cold: Meditation
+  * Act 2 Combat: Thorns
+  * Act 2 Offensive: Blessed Aim
+  * Act 2 Defense: Defiance
+  * Act 3 Fire: Cleansing
+  * Act 3 Cold: Prayer
+  * Act 3 Lightning: Holy shock + Static Field
 
 [A3 auras](https://www.twitch.tv/videos/690449508?t=0h57m26s)
 
