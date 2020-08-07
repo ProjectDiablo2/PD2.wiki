@@ -12,11 +12,7 @@ Shoots Fire Bolt
 The delay has been reduced, Cooldown reduced, Synergies changed to become a 100 point build, Duration of the fire damage per second aoe has been reduced but damage increased and part of the meteors impact damage has been changed to physical.
 
 [Meteor - reddit thread](https://www.reddit.com/r/ProjectDiablo2/comments/guw63k/monday_teaser_2_meteor_rework_reveal/)
-### Static
-Reduce Lightning resistance of enemies temporarily
-Can break immune
-### Teleport
-Teleport changed to reduce player damage by a percentage for 1.5 seconds after you teleport.
+
 
 [Post by SenpaiSomething](https://www.reddit.com/r/ProjectDiablo2/comments/hpvjn9/can_someone_following_pd_development_tell_me_if/fxuol7p/)
 
