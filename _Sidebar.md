@@ -34,3 +34,7 @@ Project Diablo 2 Wiki
   * [Elemental Skills](https://github.com/ProjectDiablo2/PD2/wiki/Elemental-Skills)
   * [Shape Shifting Skills](https://github.com/ProjectDiablo2/PD2/wiki/Shape-Shifting-Skills)
   * [Summoning Skills](https://github.com/ProjectDiablo2/PD2/wiki/Summoning-Skills)
+* [Assassin]
+  * [Martial Arts](https://github.com/ProjectDiablo2/PD2/wiki/Martial-Arts)
+  * [Shadow Disciplines](https://github.com/ProjectDiablo2/PD2/wiki/Shadow-Disciplines)
+  * [Traps](https://github.com/ProjectDiablo2/PD2/wiki/Traps)
