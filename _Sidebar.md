@@ -30,3 +30,7 @@ Project Diablo 2 Wiki
   * [Javelin and Spear Skills](https://github.com/ProjectDiablo2/PD2/wiki/Javelin-and-Spear-Skills)
   * [Passive and Magic Skills	](https://github.com/ProjectDiablo2/PD2/wiki/Passive-and-Magic-Skills)
   * [Bow and Crossbow Skills](https://github.com/ProjectDiablo2/PD2/wiki/Bow-and-Crossbow-Skills)
+* [Druid]
+  * [Elemental Skills](https://github.com/ProjectDiablo2/PD2/wiki/Elemental-Skills)
+  * [Shape Shifting Skills](https://github.com/ProjectDiablo2/PD2/wiki/Shape-Shifting-Skills)
+  * [Summoning Skills](https://github.com/ProjectDiablo2/PD2/wiki/Summoning-Skills)
