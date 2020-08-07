@@ -1,1 +1,1 @@
-Uniques
+Rings | Amulets | Charms | Jewels | Circles
