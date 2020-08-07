@@ -24,3 +24,5 @@ Project Diablo 2 Wiki
 * [PvP](https://github.com/ProjectDiablo2/PD2/wiki/PvP)
 * [Sorceress]
   * [Cold Spells](https://github.com/ProjectDiablo2/PD2/wiki/Cold-Spells)
+  * [Fire Spells]
+  * [Lightning Spells]
