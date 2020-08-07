@@ -1,1 +1,1 @@
-Rings | Amulets | Charms | Jewels | Circles
+[Rings](www.linkhere.de) | Amulets | Charms | Jewels | Circles
