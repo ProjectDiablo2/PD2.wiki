@@ -16,6 +16,6 @@
 
 [Act 3 Caster Merc Changes](https://clips.twitch.tv/RichVastMeatloafStinkyCheese)
 
-* Mercenaries can now equip gloves, belt, and boots. (No jewelry)
+## Mercenaries can now equip gloves, belt, and boots. (No jewelry)
 
-![](https://i.imgur.com/ooIFbGR.png)
+![](https://i.imgur.com/Z5zAwZV.png)
