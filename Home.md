@@ -1,6 +1,32 @@
 # Project Diablo 2 Wiki
 ## PD2 Wiki is currently incomplete and work in progress. All information has been taken from SenpaiSomething's [Twitch](https://www.twitch.tv/SenpaiSomething) streams, [Discord](https://discord.gg/RgX4MWu), and [/r/ProjectDiablo2](https://www.reddit.com/r/ProjectDiablo2/). Please be aware that these are ALPHA values and may be subject to change at any time. 
 
+Project Diablo 2 Wiki
+
+* [Home](https://github.com/ProjectDiablo2/PD2/wiki/)
+* [Skills](https://github.com/ProjectDiablo2/PD2/wiki/Skills)
+  * [Amazon](https://github.com/ProjectDiablo2/PD2/wiki/Skills#amazon)
+  * [Assassin](https://github.com/ProjectDiablo2/PD2/wiki/Skills#assassin)
+  * [Barbarian](https://github.com/ProjectDiablo2/PD2/wiki/Skills#barbarian)
+  * [Druid](https://github.com/ProjectDiablo2/PD2/wiki/Skills#druid)
+  * [Necromancer](https://github.com/ProjectDiablo2/PD2/wiki/Skills#necromancer)
+  * [Paladin](https://github.com/ProjectDiablo2/PD2/wiki/Skills#paladin)
+  * [Sorceress](https://github.com/ProjectDiablo2/PD2/wiki/Skills#sorceress)
+* [Items](https://github.com/ProjectDiablo2/PD2/wiki/Items)
+  * [Uniques](https://github.com/ProjectDiablo2/PD2/wiki/Items#uniques)
+  * [Sets](https://github.com/ProjectDiablo2/PD2/wiki/Items#sets)
+  * [Bases](https://github.com/ProjectDiablo2/PD2/wiki/Items#bases)
+  * [Runewords](https://github.com/ProjectDiablo2/PD2/wiki/Items#runewords)
+  * [Runes](https://github.com/ProjectDiablo2/PD2/wiki/Items#runes)
+  * [Gems](https://github.com/ProjectDiablo2/PD2/wiki/Items#gems)
+* [Monsters](https://github.com/ProjectDiablo2/PD2/wiki/Monsters)
+* [Mercenaries](https://github.com/ProjectDiablo2/PD2/wiki/Mercenaries)
+* [End Game](https://github.com/ProjectDiablo2/PD2/wiki/End-Game)
+* [Crafting](https://github.com/ProjectDiablo2/PD2/wiki/Crafting)
+* [Quality of Life](https://github.com/ProjectDiablo2/PD2/wiki/Quality-of-Life)
+* [PvP](https://github.com/ProjectDiablo2/PD2/wiki/PvP)
+
+
 ![](https://styles.redditmedia.com/t5_2kkfny/styles/communityIcon_03lu1jgto0751.png?width=256&s=9c10e42dc78d86e77ae02168053d695b139889d7)
 
 
