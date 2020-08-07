@@ -5,3 +5,6 @@ Meteor - reddit thread
 
 Combustion
 Shoots a ring of Fire Balls around your character
+
+Greater Hydra
+Shoots Fire Ball
