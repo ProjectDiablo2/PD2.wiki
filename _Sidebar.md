@@ -29,7 +29,7 @@ Project Diablo 2 Wiki
   * [Summoning Skills](https://github.com/ProjectDiablo2/PD2/wiki/Summoning-Skills-Necro)
   * [Poison and Bone Skills](https://github.com/ProjectDiablo2/PD2/wiki/Poison-and-Bone-Skills)
   * [Curses](https://github.com/ProjectDiablo2/PD2/wiki/Curses)
-* [Items](https://github.com/ProjectDiablo2/PD2/wiki/Items)
+* [Items](https://github.com/ProjectDiablo2/PD2/wiki/Items-1)
   * [Uniques](https://github.com/ProjectDiablo2/PD2/wiki/Uniques)
   * [Sets](https://github.com/ProjectDiablo2/PD2/wiki/Sets)
   * [Bases](https://github.com/ProjectDiablo2/PD2/wiki/Bases)
