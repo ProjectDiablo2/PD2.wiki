@@ -7,22 +7,7 @@
 |---------|---------|---------|---------|---------|---------|---------|
 |<ul><li>[Javelin & Spear Skills](https://github.com/ProjectDiablo2/PD2/wiki/Javelin-and-Spear-Skills)</ul></li><ul><li>[Passive & Magic Skills	](https://github.com/ProjectDiablo2/PD2/wiki/Passive-and-Magic-Skills)</ul></li><ul><li>[Bow & Crossbow Skills](https://github.com/ProjectDiablo2/PD2/wiki/Bow-and-Crossbow-Skills)</ul></li>|<ul><li>[Martial Arts](https://github.com/ProjectDiablo2/PD2/wiki/Martial-Arts)</ul></li><ul><li>[Shadow Disciplines](https://github.com/ProjectDiablo2/PD2/wiki/Shadow-Disciplines)</ul></li><ul><li>[Traps](https://github.com/ProjectDiablo2/PD2/wiki/Traps)</ul></li>|<ul><li>[Warcries](https://github.com/ProjectDiablo2/PD2/wiki/Warcries)</ul></li><ul><li>[Combat Masteries](https://github.com/ProjectDiablo2/PD2/wiki/Combat-Masteries)</ul></li><ul><li>[Combat Skills](https://github.com/ProjectDiablo2/PD2/wiki/Combat-Skills)</ul></li>|<ul><li>[Elemental Skills](https://github.com/ProjectDiablo2/PD2/wiki/Elemental-Skills)</ul></li><ul><li>[Shape Shifting Skills](https://github.com/ProjectDiablo2/PD2/wiki/Shape-Shifting-Skills)</ul></li><ul><li>[Summoning Skills](https://github.com/ProjectDiablo2/PD2/wiki/Summoning-Skills)</ul></li>|<ul><li>[Summoning Skills](https://github.com/ProjectDiablo2/PD2/wiki/Summoning-Skills-Necro)</ul></li><ul><li>[Poison & Bone Skills](https://github.com/ProjectDiablo2/PD2/wiki/Poison-and-Bone-Skills)</ul></li><ul><li>[Curses](https://github.com/ProjectDiablo2/PD2/wiki/Curses)</ul></li>|<ul><li>[Defensive Auras](https://github.com/ProjectDiablo2/PD2/wiki/Defensive-Auras)</ul></li><ul><li>[Offensive Auras](https://github.com/ProjectDiablo2/PD2/wiki/Offensive-Auras)</ul></li><ul><li>[Combat Skills](https://github.com/ProjectDiablo2/PD2/wiki/Combat-Skills-Paladin)</ul></li>|<ul><li>[Cold Spells](https://github.com/ProjectDiablo2/PD2/wiki/Cold-Spells)</ul></li><ul><li>[Fire Spells](https://github.com/ProjectDiablo2/PD2/wiki/Fire-Spells)</ul></li><ul><li>[Lightning Spells](https://github.com/ProjectDiablo2/PD2/wiki/Lightning-Spells)</ul></li>|
 
-
-* [Items](https://github.com/ProjectDiablo2/PD2/wiki/Items)
-  * [Uniques](https://github.com/ProjectDiablo2/PD2/wiki/Items#uniques)
-  * [Sets](https://github.com/ProjectDiablo2/PD2/wiki/Items#sets)
-  * [Bases](https://github.com/ProjectDiablo2/PD2/wiki/Items#bases)
-  * [Runewords](https://github.com/ProjectDiablo2/PD2/wiki/Items#runewords)
-  * [Runes](https://github.com/ProjectDiablo2/PD2/wiki/Items#runes)
-  * [Gems](https://github.com/ProjectDiablo2/PD2/wiki/Items#gems)
-* [Monsters](https://github.com/ProjectDiablo2/PD2/wiki/Monsters)
-* [Mercenaries](https://github.com/ProjectDiablo2/PD2/wiki/Mercenaries)
-* [End Game](https://github.com/ProjectDiablo2/PD2/wiki/End-Game)
-* [Crafting](https://github.com/ProjectDiablo2/PD2/wiki/Crafting)
-* [Quality of Life](https://github.com/ProjectDiablo2/PD2/wiki/Quality-of-Life)
-* [PvP](https://github.com/ProjectDiablo2/PD2/wiki/PvP)
-
-
+# Links
 
 * [ProjectDiablo2.com](https://projectdiablo2.com)
 * [PD2 Discord](https://discord.gg/RgX4MWu)
