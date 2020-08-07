@@ -8,3 +8,8 @@ Shoots a ring of Fire Balls around your character
 
 Greater Hydra
 Shoots Fire Ball
+
+Lesser Hydra
+Unlocks at level 12
+
+Shoots Fire Bolt
