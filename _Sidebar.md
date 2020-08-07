@@ -32,7 +32,7 @@ Project Diablo 2 Wiki
 * [Items](https://github.com/ProjectDiablo2/PD2/wiki/Items)
   * [Uniques](https://github.com/ProjectDiablo2/PD2/wiki/Items#uniques)
   * [Sets](https://github.com/ProjectDiablo2/PD2/wiki/Items#sets)
-  * [Bases](https://github.com/ProjectDiablo2/PD2/wiki/Items#bases)
+  * [Bases](https://github.com/ProjectDiablo2/PD2/wiki/Bases)
   * [Runewords](https://github.com/ProjectDiablo2/PD2/wiki/Items#runewords)
   * [Runes](https://github.com/ProjectDiablo2/PD2/wiki/Items#runes)
   * [Gems](https://github.com/ProjectDiablo2/PD2/wiki/Items#gems)
