@@ -23,4 +23,4 @@ Project Diablo 2 Wiki
 * [Quality of Life](https://github.com/ProjectDiablo2/PD2/wiki/Quality-of-Life)
 * [PvP](https://github.com/ProjectDiablo2/PD2/wiki/PvP)
 * [Sorceress]
- * [Cold Spells](https://github.com/ProjectDiablo2/PD2/wiki/Cold-Spells)
+  * [Cold Spells](https://github.com/ProjectDiablo2/PD2/wiki/Cold-Spells)
