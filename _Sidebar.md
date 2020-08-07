@@ -38,3 +38,7 @@ Project Diablo 2 Wiki
   * [Martial Arts](https://github.com/ProjectDiablo2/PD2/wiki/Martial-Arts)
   * [Shadow Disciplines](https://github.com/ProjectDiablo2/PD2/wiki/Shadow-Disciplines)
   * [Traps](https://github.com/ProjectDiablo2/PD2/wiki/Traps)
+* [Barbarian]
+  * [Combat Masteries](https://github.com/ProjectDiablo2/PD2/wiki/Combat-Masteries)
+  * [Combat Skills](https://github.com/ProjectDiablo2/PD2/wiki/Combat-Skills)
+  * [Warcries](https://github.com/ProjectDiablo2/PD2/wiki/Warcries)
