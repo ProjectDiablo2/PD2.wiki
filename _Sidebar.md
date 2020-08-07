@@ -22,7 +22,13 @@ Project Diablo 2 Wiki
 * [Crafting](https://github.com/ProjectDiablo2/PD2/wiki/Crafting)
 * [Quality of Life](https://github.com/ProjectDiablo2/PD2/wiki/Quality-of-Life)
 * [PvP](https://github.com/ProjectDiablo2/PD2/wiki/PvP)
+
 * [Sorceress]
   * [Cold Spells](https://github.com/ProjectDiablo2/PD2/wiki/Cold-Spells)
   * [Fire Spells](https://github.com/ProjectDiablo2/PD2/wiki/Fire-Spells)
   * [Lightning Spells](https://github.com/ProjectDiablo2/PD2/wiki/Lightning-Spells)
+
+* [Amazon]
+  * [Javelin and Spear Skills](https://github.com/ProjectDiablo2/PD2/wiki/Javelin-and-Spear-Skills)
+  * [Passive and Magic Skills	](https://github.com/ProjectDiablo2/PD2/wiki/Passive-and-Magic-Skills)
+  * [Bow and Crossbow Skills](https://github.com/ProjectDiablo2/PD2/wiki/Bow-and-Crossbow-Skills)
