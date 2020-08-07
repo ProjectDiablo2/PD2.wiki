@@ -35,7 +35,7 @@ Project Diablo 2 Wiki
   * [Bases](https://github.com/ProjectDiablo2/PD2/wiki/Bases)
   * [Runewords](https://github.com/ProjectDiablo2/PD2/wiki/Runewords)
   * [Runes](https://github.com/ProjectDiablo2/PD2/wiki/Runes)
-  * [Gems](https://github.com/ProjectDiablo2/PD2/wiki/Gemss)
+  * [Gems](https://github.com/ProjectDiablo2/PD2/wiki/Gems)
   * [Special Items](https://github.com/ProjectDiablo2/PD2/wiki/Special-Items)
 * [Monsters](https://github.com/ProjectDiablo2/PD2/wiki/Monsters)
 * [Mercenaries](https://github.com/ProjectDiablo2/PD2/wiki/Mercenaries)
