@@ -1,11 +1,31 @@
 # Project Diablo 2 Wiki ![](https://styles.redditmedia.com/t5_2kkfny/styles/communityIcon_03lu1jgto0751.png?width=256&s=9c10e42dc78d86e77ae02168053d695b139889d7)
 ## PD2 Wiki is currently incomplete and work in progress. All information has been taken from SenpaiSomething's [Twitch](https://www.twitch.tv/SenpaiSomething) streams, [Discord](https://discord.gg/RgX4MWu), and [/r/ProjectDiablo2](https://www.reddit.com/r/ProjectDiablo2/). Please be aware that these are ALPHA values and may be subject to change at any time. 
 
-[Skills](https://github.com/ProjectDiablo2/PD2/wiki/Skills)
+# [Skills](https://github.com/ProjectDiablo2/PD2/wiki/Skills)
 
 |[Amazon](https://github.com/ProjectDiablo2/PD2/wiki/Skills#amazon)|[Assassin](https://github.com/ProjectDiablo2/PD2/wiki/Skills#assassin)|[Barbarian](https://github.com/ProjectDiablo2/PD2/wiki/Skills#barbarian)|[Druid](https://github.com/ProjectDiablo2/PD2/wiki/Skills#druid)|[Necromancer](https://github.com/ProjectDiablo2/PD2/wiki/Skills#necromancer)|[Paladin](https://github.com/ProjectDiablo2/PD2/wiki/Skills#paladin)|[Sorceress](https://github.com/ProjectDiablo2/PD2/wiki/Skills#sorceress)
 |---------|---------|---------|---------|---------|---------|---------|
-|<ul><li>Javelin & Spear</ul></li><ul><li>Passive & Magic</ul></li><ul><li>Bow and Crossbow</ul></li>|<ul><li>Martial Arts</ul></li><ul><li>Shadow Disciplines</ul></li><ul><li>Traps</ul></li>|<ul><li>Warcries</ul></li><ul><li>Combat Masteries</ul></li><ul><li>Combat Skills</ul></li>|<ul><li>Elemental</ul></li><ul><li>Shape Shifting</ul></li><ul><li>Summoning</ul></li>|<ul><li>Summoning Spells</ul></li><ul><li>Poison & Bone</ul></li><ul><li>Curses</ul></li>|<ul><li>Defensive Auras</ul></li><ul><li>Offensive Auras</ul></li><ul><li>Combat Skills</ul></li>|<ul><li>[Cold Spells](https://github.com/ProjectDiablo2/PD2/wiki/Cold-Spells)</ul></li><ul><li>[Fire Spells](https://github.com/ProjectDiablo2/PD2/wiki/Fire-Spells)</ul></li><ul><li>[Lightning Spells](https://github.com/ProjectDiablo2/PD2/wiki/Lightning-Spells)</ul></li>|
+|<ul><li>[Javelin and Spear Skills](https://github.com/ProjectDiablo2/PD2/wiki/Javelin-and-Spear-Skills)</ul></li><ul><li>[Passive and Magic Skills	](https://github.com/ProjectDiablo2/PD2/wiki/Passive-and-Magic-Skills)</ul></li><ul><li>[Bow and Crossbow Skills](https://github.com/ProjectDiablo2/PD2/wiki/Bow-and-Crossbow-Skills)</ul></li>|<ul><li>[Martial Arts](https://github.com/ProjectDiablo2/PD2/wiki/Martial-Arts)</ul></li><ul><li>[Shadow Disciplines](https://github.com/ProjectDiablo2/PD2/wiki/Shadow-Disciplines)</ul></li><ul><li>[Traps](https://github.com/ProjectDiablo2/PD2/wiki/Traps)</ul></li>|<ul><li>[Warcries](https://github.com/ProjectDiablo2/PD2/wiki/Warcries)</ul></li><ul><li>[Combat Masteries](https://github.com/ProjectDiablo2/PD2/wiki/Combat-Masteries)</ul></li><ul><li>[Combat Skills](https://github.com/ProjectDiablo2/PD2/wiki/Combat-Skills)</ul></li>|<ul><li>[Elemental Skills](https://github.com/ProjectDiablo2/PD2/wiki/Elemental-Skills)</ul></li><ul><li>[Shape Shifting Skills](https://github.com/ProjectDiablo2/PD2/wiki/Shape-Shifting-Skills)</ul></li><ul><li>[Summoning Skills](https://github.com/ProjectDiablo2/PD2/wiki/Summoning-Skills)</ul></li>|<ul><li>Summoning Spells</ul></li><ul><li>Poison & Bone</ul></li><ul><li>Curses</ul></li>|<ul><li>[Defensive Auras](https://github.com/ProjectDiablo2/PD2/wiki/Defensive-Auras)</ul></li><ul><li>[Offensive Auras](https://github.com/ProjectDiablo2/PD2/wiki/Offensive-Auras)</ul></li><ul><li>[Combat Skills](https://github.com/ProjectDiablo2/PD2/wiki/Combat-Skills-Paladin)</ul></li>|<ul><li>[Cold Spells](https://github.com/ProjectDiablo2/PD2/wiki/Cold-Spells)</ul></li><ul><li>[Fire Spells](https://github.com/ProjectDiablo2/PD2/wiki/Fire-Spells)</ul></li><ul><li>[Lightning Spells](https://github.com/ProjectDiablo2/PD2/wiki/Lightning-Spells)</ul></li>|
+
+  * 
+  * 
+  * 
+* [Druid]
+  * 
+  * 
+  * 
+* [Assassin]
+  * 
+  * 
+  * 
+* [Barbarian]
+  * 
+  * 
+  * 
+* [Paladin]
+  * 
+  * 
+  * 
 
 * [Items](https://github.com/ProjectDiablo2/PD2/wiki/Items)
   * [Uniques](https://github.com/ProjectDiablo2/PD2/wiki/Items#uniques)
