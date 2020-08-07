@@ -1,1 +1,1 @@
-[Rings](www.linkhere.de) | Amulets | Charms | Jewels | Circles
+[Rings](https://github.com/ProjectDiablo2/PD2/wiki/Rings) | Amulets | Charms | Jewels | Circles
