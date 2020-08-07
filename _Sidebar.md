@@ -42,3 +42,7 @@ Project Diablo 2 Wiki
   * [Combat Masteries](https://github.com/ProjectDiablo2/PD2/wiki/Combat-Masteries)
   * [Combat Skills](https://github.com/ProjectDiablo2/PD2/wiki/Combat-Skills)
   * [Warcries](https://github.com/ProjectDiablo2/PD2/wiki/Warcries)
+* [Paladin]
+  * [Defensive Auras](https://github.com/ProjectDiablo2/PD2/wiki/Defensive-Auras)
+  * [Offensive Auras](https://github.com/ProjectDiablo2/PD2/wiki/Offensive-Auras)
+  * [Combat Skills](https://github.com/ProjectDiablo2/PD2/wiki/Combat-Skills-Paladin)
