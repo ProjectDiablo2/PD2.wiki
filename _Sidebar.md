@@ -22,3 +22,4 @@ Project Diablo 2 Wiki
 * [Crafting](https://github.com/ProjectDiablo2/PD2/wiki/Crafting)
 * [Quality of Life](https://github.com/ProjectDiablo2/PD2/wiki/Quality-of-Life)
 * [PvP](https://github.com/ProjectDiablo2/PD2/wiki/PvP)
+* [Sorceress](https://github.com/ProjectDiablo2/PD2/wiki/Cold-Spells)
