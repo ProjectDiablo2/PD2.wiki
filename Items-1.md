@@ -1,5 +1,6 @@
+<p align="center">
 Miscellaneous
-
+</p>
 <p align="center">
   <b><a href="https://github.com/ProjectDiablo2/PD2/wiki/Rings">Rings</a></b> | 
   <b><a href="https://github.com/ProjectDiablo2/PD2/wiki/Amulets">Amulets</a></b> | 
@@ -8,9 +9,9 @@ Miscellaneous
   <b><a href="https://github.com/ProjectDiablo2/PD2/wiki/Circlets">Circlets</a></b>  
 </p>
 
-
+<p align="center">
 Class-Specific Items: 
-
+</p>
 <p align="center">
   <b><a href="https://github.com/ProjectDiablo2/PD2/wiki/Necromancer-Items">Necromancer</a></b> | 
   <b><a href="https://github.com/ProjectDiablo2/PD2/wiki/Barbarian-Items">Barbarian</a></b> | 
@@ -20,8 +21,9 @@ Class-Specific Items:
   <b><a href="https://github.com/ProjectDiablo2/PD2/wiki/Druid-Items">Druid</a></b>  
 </p>
 
-
+<p align="center">
 Normal Unique Armor:
+</p>
 
 <p align="center">
   <b><a href="https://github.com/ProjectDiablo2/PD2/wiki/normal-unique-helms">Helms</a></b> | 
@@ -32,8 +34,9 @@ Normal Unique Armor:
 </p>
 
 
-
+<p align="center">
 Normal Unique Weapons: 
+</p>
 
 <p align="center">
   <b><a href="https://github.com/ProjectDiablo2/PD2/wiki/normal-unique-weapon-axes">Axes</a></b> | 
@@ -49,11 +52,10 @@ Normal Unique Weapons:
   <b><a href="https://github.com/ProjectDiablo2/PD2/wiki/normal-unique-weapon-daggers">Daggers</a></b>  
 </p>
 
-
-
-
-
+<p align="center">
 Exceptional Unique Armor: 
+</p>
+
 
 <p align="center">
   <b><a href="https://github.com/ProjectDiablo2/PD2/wiki/Exceptional-Unique-Armor-helm">Helm</a></b> | 
@@ -64,8 +66,10 @@ Exceptional Unique Armor:
   <b><a href="https://github.com/ProjectDiablo2/PD2/wiki/Exceptional-Unique-Armor-belts">Belts</a></b> 
 </p>
 
-
-Exceptional Unique Weapons: 
+<p align="center">
+Exceptional Unique Weapons
+</p>
+ 
 
 <p align="center">
   <b><a href="https://github.com/ProjectDiablo2/PD2/wiki/Exceptional-Unique-Weapon-axes">Axes</a></b> | 
@@ -82,8 +86,10 @@ Exceptional Unique Weapons:
   <b><a href="https://github.com/ProjectDiablo2/PD2/wiki/Exceptional-Unique-Weapon-throwing-weapons">Throwing Weapons</a></b>  
 </p>
 
-
+<p align="center">
 Elite Unique Armor: 
+</p>
+
 
 <p align="center">
   <b><a href="https://github.com/ProjectDiablo2/PD2/wiki/Elite-Unique-Armor-helm">Helm</a></b> | 
@@ -94,7 +100,10 @@ Elite Unique Armor:
   <b><a href="https://github.com/ProjectDiablo2/PD2/wiki/Elite-Unique-Armor-belts">Belts</a></b> 
 </p>
 
+<p align="center">
 Elite Unique Weapons:
+</p>
+
 
 <p align="center">
   <b><a href="https://github.com/ProjectDiablo2/PD2/wiki/Elite-Unique-Weapons-axes">Axes</a></b> | 
