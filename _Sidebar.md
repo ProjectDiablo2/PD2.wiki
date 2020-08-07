@@ -46,3 +46,7 @@ Project Diablo 2 Wiki
   * [Defensive Auras](https://github.com/ProjectDiablo2/PD2/wiki/Defensive-Auras)
   * [Offensive Auras](https://github.com/ProjectDiablo2/PD2/wiki/Offensive-Auras)
   * [Combat Skills](https://github.com/ProjectDiablo2/PD2/wiki/Combat-Skills-Paladin)
+* [Necromancer]
+  * [Summoning Skills](https://github.com/ProjectDiablo2/PD2/wiki/Summoning-Skills-Necro)
+  * [Poison and Bone Skills](https://github.com/ProjectDiablo2/PD2/wiki/Poison-and-Bone-Skills)
+  * [Curses](https://github.com/ProjectDiablo2/PD2/wiki/Curses)
